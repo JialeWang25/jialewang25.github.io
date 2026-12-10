@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiale Wang's Homepage</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #212529;
+      background: #ffffff;
+    }
+
+    a:link, a:visited {
+      color: #0071bc;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #208799;
+      text-decoration: underline;
+    }
+
+    ::selection {
+      background: rgba(220, 220, 220, 0.9);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .header {
+      padding: 48px 0 20px;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .photo-col {
+      flex: 0 0 200px;
+      text-align: center;
+    }
+
+    .photo-col img {
+      width: 190px;
+      height: 190px;
+      object-fit: cover;
+      object-position: center 18%;
+      border-radius: 18px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .bio-col {
+      flex: 1;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: 500;
+      margin: 0 0 6px 0;
+      color: #111111;
+    }
+
+    h3 {
+      font-size: 21px;
+      font-weight: 500;
+      margin: 0 0 12px 0;
+      color: #111111;
+    }
+
+    .small-div {
+      height: 10px;
+    }
+
+    .section-div {
+      height: 28px;
+    }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background-image: linear-gradient(to right, rgba(0, 113, 188, 0.2), rgba(0, 0, 0, 0.12), rgba(0, 113, 188, 0.2));
+      margin: 24px 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .proj {
+      margin-bottom: 18px;
+    }
+
+    .proj-title {
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .proj-meta {
+      color: #555555;
+      font-size: 14px;
+      margin: 2px 0 4px;
+    }
+
+    .footer {
+      height: 48px;
+    }
+
+    @media (max-width: 680px) {
+      .header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+      }
+      .photo-col {
+        flex: none;
+      }
+      .photo-col img {
+        width: 150px;
+        height: 150px;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="container">
+      <div class="header-row">
+        <div class="photo-col">
+          <img src="avatar.jpg" alt="Jiale Wang">
+        </div>
+        <div class="bio-col">
+          <h2>Jiale Wang</h2>
+          Email: <a href="mailto:wjl25@mails.tsinghua.edu.cn">wjl25@mails.tsinghua.edu.cn</a><br>
+          <a href="CV_Jiale_Wang_Tsinghua.pdf" target="_blank">[CV]</a>
+          <a href="https://github.com/JialeWang25" target="_blank">[GitHub]</a>
+
+          <div class="small-div"></div>
+          I am a sophomore undergraduate student in Smart Energy &amp; Energy Materials at
+          <a href="https://www.tsinghua.edu.cn/en/" target="_blank">Tsinghua University</a> (Ziqiang College, GPA: 3.94/4.00, Rank: 6/195).
+          Currently, I am an undergraduate researcher in <b>Prof. Qiang Zhang</b> and <b>Asst. Prof. Chenzi Zhao</b>'s group.
+          My research focuses on all-fluorine-free high-voltage electrolytes, interfacial electrochemistry for lithium metal batteries, and high-ionic-conductivity polymer electrolytes.
+
+          <div class="small-div"></div>
+          Previously, I worked with <b>Assoc. Prof. Hui Zhou</b> in the Department of Energy and Power Engineering at Tsinghua University on photothermal catalysis.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <hr>
+
+    <h3>News</h3>
+    <ul>
+      <li>2026: Awarded the <b>National Scholarship</b> (China's highest undergraduate scholarship) and <b>Tsinghua University Merit Student Award</b>.</li>
+      <li>2026: Won the <b>Grand Prize (Highest Award)</b> in the National "Energy + AI" Undergraduate Science &amp; Technology Innovation Competition.</li>
+      <li>2026: Awarded <b>Tier-A Grant (Highest Level)</b> from the Tsinghua Undergraduate Academic Advancement Program and <b>National-Level Grant</b> from the National Undergraduate Innovation &amp; Entrepreneurship Training Program.</li>
+      <li>Mar 2026: Joined Prof. Qiang Zhang &amp; Asst. Prof. Chenzi Zhao's group at Tsinghua University.</li>
+    </ul>
+
+    <hr>
+
+    <h3>Research Experience</h3>
+
+    <div class="proj">
+      <div class="proj-title">Prof. Qiang Zhang &amp; Asst. Prof. Chenzi Zhao's Group, Tsinghua University</div>
+      <div class="proj-meta">Undergraduate Research Assistant &nbsp;|&nbsp; 2026.03 – Present</div>
+      <ul>
+        <li><b>All-Fluorine-Free Electrolytes for High-Voltage Cathode in Lithium Metal Batteries</b> <i>(Tsinghua Tier-A Grant, Ongoing)</i>: Designing and screening fluorine-free solvent, salt, and additive formulations to suppress oxidative decomposition and stabilize Li-rich Mn-based oxide cathodes and Li-metal anodes; achieved &gt;92% initial Coulombic efficiency and &gt;400 stable cycles at 4.7 V, supported by EIS and XPS interfacial analysis.</li>
+        <li><b>High Ionic Conductivity Polymer Electrolytes for Solid-State Batteries: Design and Ion Transport Mechanisms</b> <i>(National-Level SRT Grant, Ongoing)</i>: Investigating polymer electrolyte architectures and Li<sup>+</sup> transport pathways for safe, high-energy-density solid-state batteries.</li>
+      </ul>
+    </div>
+
+    <div class="proj">
+      <div class="proj-title">Assoc. Prof. Hui Zhou's Group, Dept. of Energy &amp; Power Engineering, Tsinghua University</div>
+      <div class="proj-meta">Undergraduate Research Assistant &nbsp;|&nbsp; 2025.09 – 2026.08</div>
+      <ul>
+        <li><b>Temperature-Gradient-Driven Photothermal Catalytic Dry Reforming of Methane (DRM) for Green Fuel Synthesis</b>: Assisted in catalyst preparation, photothermal reaction testing, and experimental performance analysis for sustainable energy conversion.</li>
+      </ul>
+    </div>
+
+    <hr>
+
+    <h3>Selected Honors &amp; Awards</h3>
+    <ul>
+      <li><b>National Scholarship</b>, 2026</li>
+      <li><b>Grand Prize (Highest Award)</b>, National "Energy + AI" Undergraduate Science &amp; Technology Innovation Competition, 2026</li>
+      <li><b>Selected Fellow</b>, "Science &amp; Innovation Talents" Program, Dept. of Energy &amp; Power Engineering, Tsinghua University, 2026</li>
+      <li><b>Tsinghua University Merit Student Award</b> &amp; <b>Ziqiang College Science &amp; Technology Innovation Scholarship</b>, 2026</li>
+      <li><b>Third Prize</b>, National College Student Energy Conservation &amp; Emission Reduction Innovation Competition, 2026</li>
+      <li><b>Third Prize</b>, Tsinghua University "Challenge Cup" &amp; Energy and Power Design Competition, 2026</li>
+    </ul>
+
+    <div class="footer"></div>
+  </div>
+
+</body>
+</html>
